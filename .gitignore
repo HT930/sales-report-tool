@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# 環境変数
+.env
+
+# 出力ファイル（生成物は含めない）
+output/
+
+# macOS
+.DS_Store
